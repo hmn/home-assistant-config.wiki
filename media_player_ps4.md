@@ -8,7 +8,8 @@ The module requires you to have [ps4-waker](https://github.com/dhleong/ps4-waker
 
 * Install nodejs
 * Install ps4-waker
-* Setup ps4-waker
+* Download the Playstation app so you can setup a remote device
+* Start the pairing process ps4-waker -c .ps4-wake.credentials.json -d 10.0.0.4
 * Save credentials file in the config dir, default location is .ps4-wake.credentials.json in the config dir
 * Test that ps4-waker -c .ps4-wake.credentials.json -d 10.0.0.4 search works
 
