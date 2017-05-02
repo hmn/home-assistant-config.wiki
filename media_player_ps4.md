@@ -1,0 +1,21 @@
+# Introduction
+ps4.py is a custom media_player component for home assistant, that uses the tool [ps4-waker](https://github.com/dhleong/ps4-waker) to communicate with your PS4
+
+Because it uses the ps4-waker tool witch is nodejs and not python it has not been committed to the main repository.
+
+# Prerequisite
+The module requires you to have [ps4-waker](https://github.com/dhleong/ps4-waker) running already
+
+* Install nodejs
+* Install ps4-waker
+* Setup ps4-waker
+* Save credentials file in the config dir, default location is .ps4-wake.credentials.json in the config dir
+* Test that ps4-waker -c .ps4-wake.credentials.json -d 10.0.0.4 search works
+
+This docker images has node and ps4-waker installed https://hub.docker.com/r/hnicolaisen/home-assistant
+
+# Media images
+Images are mapped via http://kiot.nl/game-images-2/ and any missing images can be added via the form on the site.
+
+# Todo
+Look into writing a python module to replace ps4-waker
