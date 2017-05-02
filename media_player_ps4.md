@@ -15,6 +15,18 @@ The module requires you to have [ps4-waker](https://github.com/dhleong/ps4-waker
 
 This docker images has node and ps4-waker installed https://hub.docker.com/r/hnicolaisen/home-assistant
 
+# Custom component
+To use the ps4 custom component you need to install it by doing this :
+1. Copy https://github.com/hmn/home-assistant-config/tree/master/custom_components/media_player to your config dir under custom_components/media_player
+2. Add platform: ps4 to your configuration.yaml
+
+Example config:
+```
+media_player:
+  - platform: ps4
+    host: 10.0.0.4
+```
+
 # Media images
 Images are mapped via http://kiot.nl/game-images-2/ and any missing images can be added via the form on the site.
 
