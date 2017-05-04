@@ -27,6 +27,28 @@ media_player:
     host: 10.0.0.4
 ```
 
+## Component options
+* **host**: ip of the ps4
+* port: ps4-waker bind port
+* name: device name (Default: Playstation 4)
+* filename: credentials filename for ps4-waker (Default: .ps4-wake.credentials.json)
+* games_filename: games json file (Default: ps4-games.json)
+
+Multiple Playstation example
+```
+media_player:
+  - platform: ps4
+    name: 'Living room PS4'
+    host: 10.0.0.4
+    filename: '.ps4-wake.livingroom.credentials.json'
+    games_filename: 'ps4-games-livingroom.json'
+  - platform: ps4
+    name: 'Games room PS4'
+    host: 10.0.0.5
+    filename: '.ps4-wake.gamesroom.credentials.json'
+    games_filename: 'ps4-games-gamesroom.json'
+```
+
 # Media images
 Images are mapped via http://kiot.nl/game-images-2/ and any missing images can be added via the form on the site.
 
