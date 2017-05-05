@@ -10,6 +10,7 @@ Info on how to get access is described here https://github.com/EnergieID/smappy/
 ```yaml
 # Example configuration.yaml entry
 smappee:
+    host: 10.0.0.5
     client_id: YOUR_CLIENT_ID
     client_secret: YOUR_CLIENT_SECRET
     username: YOUR_MYSMAPPEE_USERNAME
@@ -18,6 +19,7 @@ smappee:
 
 Configuration variables:
 
+- **host** (*Required*): Your Local Smappee unit IP.
 - **client_id** (*Required*): Your Smappee API client_id.
 - **client_secret** (*Required*): Your Smappee API client_secret.
 - **username** (*Required*): Your My Smappee username.
