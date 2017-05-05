@@ -21,7 +21,7 @@ To use the ps4 custom component you need to install it by doing this :
 2. Add platform: ps4 to your configuration.yaml
 
 Example config:
-```
+```yaml
 media_player:
   - platform: ps4
     host: 10.0.0.4
