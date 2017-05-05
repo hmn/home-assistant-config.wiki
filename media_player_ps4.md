@@ -35,7 +35,7 @@ media_player:
 * games_filename: games json file (Default: ps4-games.json)
 
 Multiple Playstation example
-```
+```yaml
 media_player:
   - platform: ps4
     name: 'Living room PS4'
