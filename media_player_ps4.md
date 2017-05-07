@@ -31,11 +31,13 @@ media_player:
 * **host**: ip of the ps4
 * port: ps4-waker bind port
 * name: device name (Default: Playstation 4)
+* cmd: ps4 waker command (Default: ps4-waker)
 * filename: credentials filename for ps4-waker (Default: .ps4-wake.credentials.json)
-* games_filename: games json file (Default: ps4-games.json)
+* games_filename: games json file, data file of the games started on your playstation (Default: ps4-games.json)
 * imagemap_josn: imagemap json file (Default: https://github.com/hmn/ps4-imagemap/raw/master/games.json)
 
-Multiple Playstation example
+## Examples
+Multiple Playstation example with seperate games list and credentials for each ps4
 ```yaml
 media_player:
   - platform: ps4
@@ -48,6 +50,16 @@ media_player:
     host: 10.0.0.5
     filename: '.ps4-wake.gamesroom.credentials.json'
     games_filename: 'ps4-games-gamesroom.json'
+```
+
+Alternative ps4-waker run command with custom config files
+```yaml
+media_player:
+  - platform: ps4
+    host: 10.0.0.4
+    cmd: 'sudo ps4-waker'
+    filename: 'ps4-wake.credentials.json'
+    games_filename: 'ps4-games.json'
 ```
 
 # Media images
