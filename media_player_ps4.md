@@ -36,6 +36,17 @@ media_player:
 * games_filename: games json file, data file of the games started on your playstation (Default: ps4-games.json)
 * imagemap_josn: imagemap json file (Default: https://github.com/hmn/ps4-imagemap/raw/master/games.json)
 
+### games json file example
+The json games file is automaticly written and updates every time you start a game, but if you need to edit it manually the format is :
+```json
+{
+	"CUSA02491": "Mass Effect\u2122", 
+	"CUSA01116": "YouTube", 
+	"CUSA01262": "Tom Clancy's The Division\u2122", 
+	"CUSA01703": "Plex"
+}
+```
+
 ## Examples
 Multiple Playstation example with seperate games list and credentials for each ps4
 ```yaml
