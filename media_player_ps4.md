@@ -33,6 +33,7 @@ media_player:
 * name: device name (Default: Playstation 4)
 * filename: credentials filename for ps4-waker (Default: .ps4-wake.credentials.json)
 * games_filename: games json file (Default: ps4-games.json)
+* imagemap_josn: imagemap json file (Default: https://github.com/hmn/ps4-imagemap/raw/master/games.json)
 
 Multiple Playstation example
 ```yaml
@@ -50,7 +51,9 @@ media_player:
 ```
 
 # Media images
-Images are mapped via http://kiot.nl/game-images-2/ and any missing images can be added via the form on the site.
+Images are mapped using a json file
+The project is here https://github.com/hmn/ps4-imagemap
+If a game is missing you can fork the project and create a pull request
 
 # Todo
 Look into writing a python module to replace ps4-waker
