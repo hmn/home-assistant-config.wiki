@@ -35,6 +35,7 @@ media_player:
 * filename: credentials filename for ps4-waker (Default: .ps4-wake.credentials.json)
 * games_filename: games json file, data file of the games started on your playstation (Default: ps4-games.json)
 * imagemap_json: imagemap json file (Default: https://github.com/hmn/ps4-imagemap/raw/master/games.json)
+* local_store: local www folder to use instead of imagemap (Default: None)
 
 ### games json file example
 The json games file is automaticly written and updates every time you start a game, but if you need to edit it manually the format is :
@@ -71,6 +72,14 @@ media_player:
     cmd: 'sudo ps4-waker'
     filename: 'ps4-wake.credentials.json'
     games_filename: 'ps4-games.json'
+```
+
+Load images from local www dir
+```yaml
+media_player:
+  - platform: ps4
+    host: 10.0.0.4
+    local_store: games
 ```
 
 # Media images
