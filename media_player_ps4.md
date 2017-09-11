@@ -74,7 +74,7 @@ media_player:
     games_filename: 'ps4-games.json'
 ```
 
-Load images from local www dir
+Load images from local www dir. Naming convention for images is www/{local_store folder}/{titleid}.jpg
 ```yaml
 media_player:
   - platform: ps4
